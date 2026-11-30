@@ -1,10 +1,16 @@
-CONTROL DE ASISTENCIA - paquete PWA (version 2.3.9). Es la unica version: subela al repositorio de Asistencia que ya usas.
+CONTROL DE ASISTENCIA - paquete PWA (version 2.4.0). Es la unica version: subela al repositorio de Asistencia que ya usas.
 Repositorio: Asistencia-P30   Enlace: https://reguchis.github.io/Asistencia-P30/
 IMPORTANTE: no cambies el nombre del repositorio. Los celulares reconocen la app por esa direccion;
 si cambia, el icono deja de actualizarse solo y cada docente tendria que reinstalar la app.
 Sube TODO el contenido de esta carpeta (no la carpeta dentro de otra) a un hosting con HTTPS.
 Archivos: index.html, sw.js, version.json, manifest.webmanifest, icon-192-v3.png, icon-512-v3.png, icon-maskable-512-v3.png, apple-touch-icon-v3.png y favicon-32-v3.png (íconos nuevos desde la 2.1.24; los icon-192.png e icon-512.png anteriores ya no se usan y puedes borrarlos del repositorio)
 y la carpeta lib (jsQR.js, qrcode.js).
+
+NOVEDADES 2.4.0
+- Horario > Mi horario semanal: si todavia no guardas tus Horas de clase, la cuadricula completa el turno (07:00 a 14:10, receso 9:30 a 10:00; vespertino 13:00 a 20:10 si tu primera clase es despues de las 12:00) antes, entre y despues de tus clases. Antes, al agregar la primera clase desaparecian los + de las demas horas. Si ya guardaste tus Horas de clase no cambia nada.
+- Reportes > Compartir % de asistencia con Tareas: el archivo lleva la fecha de la ultima clase cerrada de cada grupo y materia (Tareas 1.4.8 la muestra). Los archivos anteriores se siguen importando igual.
+- Debajo de ese boton: cuando lo compartiste por ultima vez en este dispositivo y, si desde entonces cerraste o corregiste clases de esos grupos, un aviso para volver a compartirlo.
+- Sin cambios en datos ni respaldos.
 
 NOVEDADES 2.3.9
 - Hoy > Mis clases de hoy: una tarjeta por clase (sin columnas). Arriba el horario y el grupo; en las pendientes, en curso o no impartidas, el nombre completo de la materia y los botones a todo el ancho (Tomar y No impartida; Quitar «no impartida»).

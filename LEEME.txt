@@ -1,10 +1,15 @@
-CONTROL DE ASISTENCIA - paquete PWA (version 2.3.7). Es la unica version: subela al repositorio de Asistencia que ya usas.
+CONTROL DE ASISTENCIA - paquete PWA (version 2.3.8). Es la unica version: subela al repositorio de Asistencia que ya usas.
 Repositorio: Asistencia-P30   Enlace: https://reguchis.github.io/Asistencia-P30/
 IMPORTANTE: no cambies el nombre del repositorio. Los celulares reconocen la app por esa direccion;
 si cambia, el icono deja de actualizarse solo y cada docente tendria que reinstalar la app.
 Sube TODO el contenido de esta carpeta (no la carpeta dentro de otra) a un hosting con HTTPS.
 Archivos: index.html, sw.js, version.json, manifest.webmanifest, icon-192-v3.png, icon-512-v3.png, icon-maskable-512-v3.png, apple-touch-icon-v3.png y favicon-32-v3.png (íconos nuevos desde la 2.1.24; los icon-192.png e icon-512.png anteriores ya no se usan y puedes borrarlos del repositorio)
 y la carpeta lib (jsQR.js, qrcode.js).
+
+NOVEDADES 2.3.8
+- Hoy > Mis clases de hoy: el boton de tres puntos cambia por el simbolo de no impartida (⊘). Al tocarlo pregunta si quieres marcar esa clase como no impartida (puedes cancelar) y despues pide el motivo, igual que antes.
+- Lista de alumnos (clase en curso, Corregir y Fecha anterior): el nombre se ve mas grande y en negritas, y la matricula tambien crece. Cada nombre va en una sola linea: si es muy largo para la pantalla, se achica solo lo necesario (nunca menos de 12 px); al girar el telefono se vuelve a ajustar.
+- Sin cambios en datos ni respaldos.
 
 NOVEDADES 2.3.7
 - Lista de alumnos (clase en curso, Corregir clase cerrada y Capturar clase de fecha anterior): se quito la leyenda de colores repetida. Los contadores y la etiqueta de cada alumno ya dicen el estado con su color. En Reportes y en la Ayuda la leyenda sigue igual.

@@ -1,10 +1,15 @@
-CONTROL DE ASISTENCIA - paquete PWA (version 2.4.1). Es la unica version: subela al repositorio de Asistencia que ya usas.
+CONTROL DE ASISTENCIA - paquete PWA (version 2.4.2). Es la unica version: subela al repositorio de Asistencia que ya usas.
 Repositorio: Asistencia-P30   Enlace: https://reguchis.github.io/Asistencia-P30/
 IMPORTANTE: no cambies el nombre del repositorio. Los celulares reconocen la app por esa direccion;
 si cambia, el icono deja de actualizarse solo y cada docente tendria que reinstalar la app.
 Sube TODO el contenido de esta carpeta (no la carpeta dentro de otra) a un hosting con HTTPS.
 Archivos: index.html, sw.js, version.json, manifest.webmanifest, icon-192-v3.png, icon-512-v3.png, icon-maskable-512-v3.png, apple-touch-icon-v3.png y favicon-32-v3.png (íconos nuevos desde la 2.1.24; los icon-192.png e icon-512.png anteriores ya no se usan y puedes borrarlos del repositorio)
 y la carpeta lib (jsQR.js, qrcode.js).
+
+NOVEDADES 2.4.2
+- Ver lista: los botones de cada alumno cambian de orden a P (permiso), F (falta), A (asistencia) y R (retardo). La A queda donde cae el pulgar al usar el celular con la mano derecha. Las letras y los colores son los mismos; solo cambia el lugar.
+- Proteccion al deslizar: si tocas un boton justo cuando la lista se esta desplazando (por ejemplo, para frenarla), el toque no cuenta durante medio segundo.
+- Sin cambios en datos, respaldos, calculos ni en el archivo para Excel.
 
 NOVEDADES 2.4.1
 - Hoy: la clase registrada que abres se queda resaltada (fondo y barra de color) mientras esta abierta. Ya no hay destello gris al tocarla en Android.

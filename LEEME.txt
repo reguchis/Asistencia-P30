@@ -1,10 +1,16 @@
-CONTROL DE ASISTENCIA - paquete PWA (version 2.4.0). Es la unica version: subela al repositorio de Asistencia que ya usas.
+CONTROL DE ASISTENCIA - paquete PWA (version 2.4.1). Es la unica version: subela al repositorio de Asistencia que ya usas.
 Repositorio: Asistencia-P30   Enlace: https://reguchis.github.io/Asistencia-P30/
 IMPORTANTE: no cambies el nombre del repositorio. Los celulares reconocen la app por esa direccion;
 si cambia, el icono deja de actualizarse solo y cada docente tendria que reinstalar la app.
 Sube TODO el contenido de esta carpeta (no la carpeta dentro de otra) a un hosting con HTTPS.
 Archivos: index.html, sw.js, version.json, manifest.webmanifest, icon-192-v3.png, icon-512-v3.png, icon-maskable-512-v3.png, apple-touch-icon-v3.png y favicon-32-v3.png (íconos nuevos desde la 2.1.24; los icon-192.png e icon-512.png anteriores ya no se usan y puedes borrarlos del repositorio)
 y la carpeta lib (jsQR.js, qrcode.js).
+
+NOVEDADES 2.4.1
+- Hoy: la clase registrada que abres se queda resaltada (fondo y barra de color) mientras esta abierta. Ya no hay destello gris al tocarla en Android.
+- Horario > Lista de clases: en celular la materia va en su propio renglon a todo el ancho; dia, horario, grupo y los botones van arriba en un solo renglon. En computadora se ve igual.
+- Ajustes > Cuidado > Borrar datos: al abrirlo se resalta en rojo.
+- Solo apariencia: sin cambios en datos, respaldos ni calculos.
 
 NOVEDADES 2.4.0
 - Horario > Mi horario semanal: si todavia no guardas tus Horas de clase, la cuadricula completa el turno (07:00 a 14:10, receso 9:30 a 10:00; vespertino 13:00 a 20:10 si tu primera clase es despues de las 12:00) antes, entre y despues de tus clases. Antes, al agregar la primera clase desaparecian los + de las demas horas. Si ya guardaste tus Horas de clase no cambia nada.

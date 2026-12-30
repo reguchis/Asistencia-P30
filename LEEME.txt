@@ -1,10 +1,27 @@
-CONTROL DE ASISTENCIA - paquete PWA (version 2.4.4). Es la unica version: subela al repositorio de Asistencia que ya usas.
+CONTROL DE ASISTENCIA - paquete PWA (version 2.4.8). Es la unica version: subela al repositorio de Asistencia que ya usas.
 Repositorio: Asistencia-P30   Enlace: https://reguchis.github.io/Asistencia-P30/
 IMPORTANTE: no cambies el nombre del repositorio. Los celulares reconocen la app por esa direccion;
 si cambia, el icono deja de actualizarse solo y cada docente tendria que reinstalar la app.
 Sube TODO el contenido de esta carpeta (no la carpeta dentro de otra) a un hosting con HTTPS.
 Archivos: index.html, sw.js, version.json, manifest.webmanifest, icon-192-v3.png, icon-512-v3.png, icon-maskable-512-v3.png, apple-touch-icon-v3.png y favicon-32-v3.png (íconos nuevos desde la 2.1.24; los icon-192.png e icon-512.png anteriores ya no se usan y puedes borrarlos del repositorio)
 y la carpeta lib (jsQR.js, qrcode.js).
+
+NOVEDADES 2.4.8
+- Reportes, en celular: al elegir 'Todos mis grupos', Grupo y Materia miden lo mismo.
+
+NOVEDADES 2.4.7
+- Reportes, en celular: 'Del' y 'al' en un solo renglon; 'Todos mis grupos' se lee completo al elegirlo; la materia sale con nombre corto (en el reporte va completa).
+- Tema oscuro: el icono del calendario ya se ve (antes salia negro).
+- Sin cambios en datos, respaldos, calculos ni en los archivos que se exportan.
+
+NOVEDADES 2.4.5
+- Pantallas menos cargadas, con las mismas funciones:
+  Hoy: la proxima clase en una tarjeta pequena; las clases pendientes en un renglon que se abre al tocarlo (Tomar / No impartida). Si ya paso su hora, dice 'sin registrar'.
+  Alumnos: el grupo y la busqueda en una sola tarjeta; en la lista, botones con tu grupo y 'Todos mis grupos'.
+  Horario: colores y descargas debajo del horario, plegados.
+  Reportes: formulario corto; las descargas y 'Cerrar reporte' aparecen junto al reporte al generarlo; lo de Tareas (y Excel) va en 'Compartir'.
+- Textos de ayuda cortos, con un boton '?' para leer el resto.
+- Sin cambios en datos, respaldos, calculos ni en los archivos que se exportan.
 
 NOVEDADES 2.4.4
 - Botones de cada alumno en el orden P, R, A, F (permiso, retardo, asistencia, falta).

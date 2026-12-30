@@ -1,10 +1,14 @@
-CONTROL DE ASISTENCIA - paquete PWA (version 2.6.0). Es la unica version: subela al repositorio de Asistencia que ya usas.
+CONTROL DE ASISTENCIA - paquete PWA (version 2.6.1). Es la unica version: subela al repositorio de Asistencia que ya usas.
 Repositorio: Asistencia-P30   Enlace: https://reguchis.github.io/Asistencia-P30/
 IMPORTANTE: no cambies el nombre del repositorio. Los celulares reconocen la app por esa direccion;
 si cambia, el icono deja de actualizarse solo y cada docente tendria que reinstalar la app.
 Sube TODO el contenido de esta carpeta (no la carpeta dentro de otra) a un hosting con HTTPS.
 Archivos: index.html, sw.js, version.json, manifest.webmanifest, icon-192-v3.png, icon-512-v3.png, icon-maskable-512-v3.png, apple-touch-icon-v3.png y favicon-32-v3.png (íconos nuevos desde la 2.1.24; los icon-192.png e icon-512.png anteriores ya no se usan y puedes borrarlos del repositorio)
 y la carpeta lib (jsQR.js, qrcode.js).
+
+NOVEDADES 2.6.1
+- Reportes: si llega febrero o agosto y todavía no cierras el semestre, los botones Parcial 1, 2, 3 y Semestre siguen con sus fechas hasta que lo cierres o pongas las del nuevo. El respaldo tambien lleva el nombre de ese semestre.
+- Sin cambios en datos, calculos ni en los archivos que se exportan.
 
 NOVEDADES 2.6.0
 - Alumnos (boton del lapiz): 'Cargo en el grupo' (opcional): Jefa, Jefe, Subjefa o Subjefe. Sale como etiqueta junto a la matricula al pasar lista y en la lista de alumnos.

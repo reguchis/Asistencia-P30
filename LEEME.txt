@@ -1,10 +1,16 @@
-CONTROL DE ASISTENCIA - paquete PWA (version 2.6.7). Es la unica version: subela al repositorio de Asistencia que ya usas.
+CONTROL DE ASISTENCIA - paquete PWA (version 2.6.8). Es la unica version: subela al repositorio de Asistencia que ya usas.
 Repositorio: Asistencia-P30   Enlace: https://reguchis.github.io/Asistencia-P30/
 IMPORTANTE: no cambies el nombre del repositorio. Los celulares reconocen la app por esa direccion;
 si cambia, el icono deja de actualizarse solo y cada docente tendria que reinstalar la app.
 Sube TODO el contenido de esta carpeta (no la carpeta dentro de otra) a un hosting con HTTPS.
 Archivos: index.html, sw.js, version.json, manifest.webmanifest, icon-192-v3.png, icon-512-v3.png, icon-maskable-512-v3.png, apple-touch-icon-v3.png y favicon-32-v3.png (íconos nuevos desde la 2.1.24; los icon-192.png e icon-512.png anteriores ya no se usan y puedes borrarlos del repositorio)
 y la carpeta lib (jsQR.js, qrcode.js).
+
+NOVEDADES 2.6.8
+- Nombres mas claros: Compartir alumnos con otro docente, Mostrar y Escanear codigos QR, Pasar mis datos a otro dispositivo, Mostrar la clase antes y Capturar clase fuera de horario. Hacen lo mismo que antes. En toda la app se dice dispositivo.
+- Manual de uso en el mismo orden de la pantalla.
+- Botones alineados y textos del signo ? revisados. Los campos de numero ya no muestran flechas y solo cambian al escribir.
+- Sin cambios en datos, calculos ni en los archivos que se descargan.
 
 NOVEDADES 2.6.7
 - Corregir clase cerrada y Capturar clase anterior: dice Sin registro en vez de Pendiente, igual que en Detalle por fecha.
